@@ -11,10 +11,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://gabrielbrasileiro.github.io/open-wallet-macos/OpenWallet-2.0.0.dmg" length="8329195" type="application/octet-stream" sparkle:edSignature="MOpKCXnT1LbSju0Ww7rvX3efH0lMJuRlGhcWdJwnEG7bkTNr7TRV2QbeTd+cUwTmrIZ/f3SRs7qPcSXztDQoCA=="></enclosure>
+            <enclosure url="https://github.com/GabrielBrasileiro/open-wallet-macos/releases/download/2.0.0-4/OpenWallet.dmg" length="8329195" type="application/octet-stream" sparkle:edSignature="MOpKCXnT1LbSju0Ww7rvX3efH0lMJuRlGhcWdJwnEG7bkTNr7TRV2QbeTd+cUwTmrIZ/f3SRs7qPcSXztDQoCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: KMQW4Gpm5r01PcfQP9p1n+FSAyfbk2k3VZrrh0nsZ4Wicth5MrgTsSPw1A9JXdbxSE8O58xr7DbDHr+URbnwCw==
-length: 1257
+edSignature: dmB8ZQJEDJ/cElljt395CjpT1S6gf2Kv0eDI8ezTfYJ3YBV7lafeCD7VTtSrq1q+RZUfGgsr836DN9gj6cXKAQ==
+length: 1278
 -->
